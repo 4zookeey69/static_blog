@@ -1,8 +1,12 @@
 ---
-title: "ゲーミング環境～2026年夏秋の陣～"
-description: "2026年夏秋のゲーミング環境について"
+title: ゲーミング環境～2026年夏秋の陣～
+description: 2026年夏秋のゲーミング環境について
 pubDate: 2026-09-23
-tags: ["Gaming", "Gadget"]
+tags:
+  - Gadget
+  - Gaming
+heroImage: /images/gadjet_thumnail.jpg
+heroImageAlt: ''
 ---
 
 ## 【ゲーミングノートPC】GALLERIA　ZL9R-R57T-6
