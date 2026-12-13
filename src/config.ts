@@ -26,7 +26,7 @@ export const SITE = {
    * Set to an empty string to drop the Japanese accents entirely.
    */
   titleMark: "小豆",
-  tagline: "~Ease Groovy Winds~",
+  tagline: "~Ease GaminGroovy Words~",
   description:
     "Everything favorite and important,in my life.",
   /** BCP 47 language tag, written to <html lang>. */
@@ -52,7 +52,7 @@ export const NAV: NavItem[] = [
 
 export const SOCIAL: SocialLink[] = [
  // { label: "GitHub", href: "https://github.com/kpab/astro-sumi" },
-  { label: "X", href:"https://x.com/4ZooKeey69"},
+ // { label: "X", href:"https://x.com/4ZooKeey69"},
   { label: "Bluesky", href:"https://bsky.app/profile/4zookeey69.bsky.social"}
 
 ];
