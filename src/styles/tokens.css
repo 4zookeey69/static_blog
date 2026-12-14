@@ -12,18 +12,18 @@
 
   /* ---- palette ------------------------------------------------------- */
   /* washi (paper) */
-  --washi-100: #fcfafc;
+  --washi-100: #f8efe0;
   --washi-200: #f6eff5;
   --washi-300: #ede2ec;
-  --washi-400: #dfd0de;
+  --washi-400: #d8c7b2;
 
   /* sumi (ink) */
   --sumi-100: #f5ebd6;
   --sumi-400: #cbb99e;
-  --sumi-700: #735770;
-  --sumi-800: #594157;
-  --sumi-900: #463244;
-  --sumi-950: #362534;
+  --sumi-700: #876b82;
+  --sumi-800: #664c61;
+  --sumi-900: #523c4e;
+  --sumi-950: #412e3e;
 
   /* shu (vermilion) */
   --shu-500: #d16b86;
