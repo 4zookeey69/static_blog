@@ -26,8 +26,8 @@
   --sumi-950: #412e3e;
 
   /* shu (vermilion) */
-  --shu-500: #d16b86;
-  --shu-400: #e88ca5;
+  --shu-500: #dc8278;
+  --shu-400: #f2a69c;
 
   /* ---- semantic colours ---------------------------------------------- */
   --color-bg: light-dark(var(--washi-200), var(--sumi-950));
